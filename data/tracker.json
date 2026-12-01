@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T08:23",
+ "generated": "2026-12-01T21:55",
  "today": "2026-12-01",
  "exam": {
   "date": "2026-12-14",
@@ -5539,16 +5539,16 @@
   }
  ],
  "overall": {
-  "right": 108,
-  "n": 216,
-  "pct": 50.0
+  "right": 109,
+  "n": 217,
+  "pct": 50.2
  },
  "by_paper": {
   "P2": {
-   "right": 108,
-   "n": 216,
-   "pct": 50.0,
-   "last": "2026-11-26"
+   "right": 109,
+   "n": 217,
+   "pct": 50.2,
+   "last": "2026-12-01"
   }
  },
  "by_format": {
@@ -5589,10 +5589,10 @@
    "last": "2026-10-11"
   },
   "Direct": {
-   "right": 4,
-   "n": 4,
+   "right": 5,
+   "n": 5,
    "pct": 100.0,
-   "last": "2026-11-26"
+   "last": "2026-12-01"
   }
  },
  "by_source": {
@@ -5615,10 +5615,10 @@
    "last": "2026-11-18"
   },
   "Popup": {
-   "right": 4,
-   "n": 4,
+   "right": 5,
+   "n": 5,
    "pct": 100.0,
-   "last": "2026-11-26"
+   "last": "2026-12-01"
   }
  },
  "causes": {
@@ -5626,7 +5626,7 @@
   "Recall": 9,
   "Careless": 6
  },
- "untagged": 2,
+ "untagged": 3,
  "trend": [
   {
    "date": "2026-11-02",
@@ -5833,9 +5833,9 @@
   },
   {
    "date": "2026-12-01",
-   "n": 0,
-   "pct": null,
-   "roll_n": 1,
+   "n": 1,
+   "pct": 100.0,
+   "roll_n": 2,
    "roll_pct": 100.0
   }
  ],
@@ -6352,18 +6352,27 @@
   },
   {
    "date": "2026-12-01",
-   "q": 0,
+   "q": 1,
    "sit": 0,
    "min": 0
   }
  ],
- "streak": 0,
- "last_active": "2026-11-26",
- "active_days_30": 14,
+ "streak": 1,
+ "last_active": "2026-12-01",
+ "active_days_30": 15,
  "strengths": {
   "units": [],
   "topics": [],
-  "formats": []
+  "formats": [
+   {
+    "key": "Direct",
+    "label": "Direct",
+    "right": 5,
+    "n": 5,
+    "pct": 100.0,
+    "last": "2026-12-01"
+   }
+  ]
  },
  "weaknesses": {
   "units": [
@@ -7672,12 +7681,6 @@
   },
   {
    "level": "high",
-   "title": "No study logged recently",
-   "why": "Last activity: 2026-11-26.",
-   "action": "Even one section today keeps the thread."
-  },
-  {
-   "level": "high",
    "title": "Paper II pace is behind the exam date",
    "why": "10 topics understood in the last 14 days (5.0/week). 88 topics left; at this pace you finish around 2027-04-03, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 47.4 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
@@ -7771,6 +7774,12 @@
    "title": "Paper I has been quiet",
    "why": "No Paper I questions or study in the last 7 days. Paper I is 100 of the 300 marks.",
    "action": "The plan has 30 minutes a day for Paper I."
+  },
+  {
+   "level": "medium",
+   "title": "You skipped 85% of NET popups this week",
+   "why": "11 of 13 NET popup questions were skipped.",
+   "action": "Each answered popup sharpens this tracker's picture of your weak spots."
   }
  ],
  "tests": [
@@ -8087,8 +8096,8 @@
   "paper1_quiet_days": 7
  },
  "inputs": {
-  "answers": 216,
-  "popups_seen": 207,
+  "answers": 217,
+  "popups_seen": 212,
   "study_rows": 16,
   "mocks": 0,
   "v2_synced": 1
