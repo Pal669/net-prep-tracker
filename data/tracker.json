@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-30T14:20",
- "today": "2026-11-30",
+ "generated": "2026-12-01T08:23",
+ "today": "2026-12-01",
  "exam": {
   "date": "2026-12-14",
   "label": "OFFICIAL WINDOW 14-21 Dec",
   "basis": "NTA UGC-NET Dec 2026 Information Bulletin (dated 2026-10-16): exam 14-18 Dec and 21 Dec 2026. Economics (code 01) subject-wise date not yet out; earliest day used. Saved: Govt Job/Government Teacher/notifications/2026-10-16_NTA-UGC-NET-Dec-2026-Information-Bulletin.pdf",
-  "days_left": 14
+  "days_left": 13
  },
  "status_labels": {
   "not_started": "Not started",
@@ -5629,13 +5629,6 @@
  "untagged": 2,
  "trend": [
   {
-   "date": "2026-11-01",
-   "n": 7,
-   "pct": 14.3,
-   "roll_n": 50,
-   "roll_pct": 46.0
-  },
-  {
    "date": "2026-11-02",
    "n": 0,
    "pct": null,
@@ -5836,6 +5829,13 @@
    "n": 0,
    "pct": null,
    "roll_n": 2,
+   "roll_pct": 100.0
+  },
+  {
+   "date": "2026-12-01",
+   "n": 0,
+   "pct": null,
+   "roll_n": 1,
    "roll_pct": 100.0
   }
  ],
@@ -6349,11 +6349,17 @@
    "q": 0,
    "sit": 0,
    "min": 0
+  },
+  {
+   "date": "2026-12-01",
+   "q": 0,
+   "sit": 0,
+   "min": 0
   }
  ],
  "streak": 0,
  "last_active": "2026-11-26",
- "active_days_30": 15,
+ "active_days_30": 14,
  "strengths": {
   "units": [],
   "topics": [],
@@ -7354,10 +7360,10 @@
  "revision_upcoming": 0,
  "pace": {
   "remaining": 88,
-  "needed_per_week": 44.0,
+  "needed_per_week": 47.4,
   "rate_per_week": 5.0,
   "recent_done_14d": 10,
-  "projected_finish": "2027-04-02",
+  "projected_finish": "2027-04-03",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7673,7 +7679,7 @@
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "10 topics understood in the last 14 days (5.0/week). 88 topics left; at this pace you finish around 2027-04-02, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 44.0 topics/week.",
+   "why": "10 topics understood in the last 14 days (5.0/week). 88 topics left; at this pace you finish around 2027-04-03, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 47.4 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
@@ -8082,7 +8088,7 @@
  },
  "inputs": {
   "answers": 216,
-  "popups_seen": 205,
+  "popups_seen": 207,
   "study_rows": 16,
   "mocks": 0,
   "v2_synced": 1
