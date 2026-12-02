@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-02T16:35",
- "today": "2026-12-02",
+ "generated": "2026-12-03T03:21",
+ "today": "2026-12-03",
  "exam": {
   "date": "2026-12-14",
   "label": "OFFICIAL WINDOW 14-21 Dec",
   "basis": "NTA UGC-NET Dec 2026 Information Bulletin (dated 2026-10-16): exam 14-18 Dec and 21 Dec 2026. Economics (code 01) subject-wise date not yet out; earliest day used. Saved: Govt Job/Government Teacher/notifications/2026-10-16_NTA-UGC-NET-Dec-2026-Information-Bulletin.pdf",
-  "days_left": 12
+  "days_left": 11
  },
  "status_labels": {
   "not_started": "Not started",
@@ -681,10 +681,10 @@
      "total": 12,
      "done": 0,
      "acc": {
-      "right": 38,
-      "n": 64,
-      "pct": 59.4,
-      "last": "2026-11-19"
+      "right": 62,
+      "n": 90,
+      "pct": 68.9,
+      "last": "2026-12-02"
      },
      "target": "2026-10-27",
      "open_mistakes": 59,
@@ -1014,10 +1014,10 @@
        "name": "IS-LM Model Approach",
        "status": "learning",
        "acc": {
-        "right": 36,
-        "n": 62,
-        "pct": 58.1,
-        "last": "2026-11-19"
+        "right": 60,
+        "n": 88,
+        "pct": 68.2,
+        "last": "2026-12-02"
        },
        "note": "Macro evergreen-first (#53); Lesson M1 IS-LM, Step 1 of 13 taught; resume Step 2",
        "subtopics": [
@@ -5539,16 +5539,16 @@
   }
  ],
  "overall": {
-  "right": 109,
-  "n": 217,
-  "pct": 50.2
+  "right": 133,
+  "n": 243,
+  "pct": 54.7
  },
  "by_paper": {
   "P2": {
-   "right": 109,
-   "n": 217,
-   "pct": 50.2,
-   "last": "2026-12-01"
+   "right": 133,
+   "n": 243,
+   "pct": 54.7,
+   "last": "2026-12-02"
   }
  },
  "by_format": {
@@ -5577,10 +5577,10 @@
    "last": "2026-11-19"
   },
   "Objective": {
-   "right": 67,
-   "n": 115,
-   "pct": 58.3,
-   "last": "2026-11-18"
+   "right": 91,
+   "n": 141,
+   "pct": 64.5,
+   "last": "2026-12-02"
   },
   "Application": {
    "right": 0,
@@ -5603,10 +5603,10 @@
    "last": "2026-11-19"
   },
   "Past paper": {
-   "right": 57,
-   "n": 87,
-   "pct": 65.5,
-   "last": "2026-11-18"
+   "right": 81,
+   "n": 113,
+   "pct": 71.7,
+   "last": "2026-12-02"
   },
   "Revision": {
    "right": 5,
@@ -5622,19 +5622,12 @@
   }
  },
  "causes": {
-  "Concept gap": 93,
+  "Concept gap": 95,
   "Recall": 9,
   "Careless": 6
  },
  "untagged": 3,
  "trend": [
-  {
-   "date": "2026-11-03",
-   "n": 0,
-   "pct": null,
-   "roll_n": 50,
-   "roll_pct": 46.0
-  },
   {
    "date": "2026-11-04",
    "n": 4,
@@ -5833,10 +5826,17 @@
   },
   {
    "date": "2026-12-02",
+   "n": 26,
+   "pct": 92.3,
+   "roll_n": 28,
+   "roll_pct": 92.9
+  },
+  {
+   "date": "2026-12-03",
    "n": 0,
    "pct": null,
-   "roll_n": 2,
-   "roll_pct": 100.0
+   "roll_n": 27,
+   "roll_pct": 92.6
   }
  ],
  "calendar": [
@@ -6358,14 +6358,20 @@
   },
   {
    "date": "2026-12-02",
+   "q": 26,
+   "sit": 0,
+   "min": 0
+  },
+  {
+   "date": "2026-12-03",
    "q": 0,
    "sit": 0,
    "min": 0
   }
  ],
- "streak": 1,
- "last_active": "2026-12-01",
- "active_days_30": 15,
+ "streak": 2,
+ "last_active": "2026-12-02",
+ "active_days_30": 16,
  "strengths": {
   "units": [],
   "topics": [],
@@ -6389,14 +6395,6 @@
     "n": 150,
     "pct": 45.3,
     "last": "2026-11-07"
-   },
-   {
-    "key": "P2:2",
-    "label": "Paper II · Unit 2 Macro Economics",
-    "right": 38,
-    "n": 64,
-    "pct": 59.4,
-    "last": "2026-11-19"
    }
   ],
   "topics": [
@@ -6407,14 +6405,6 @@
     "n": 150,
     "pct": 45.3,
     "last": "2026-11-07"
-   },
-   {
-    "key": "P2:2.8",
-    "label": "2.8 IS-LM Model Approach",
-    "right": 36,
-    "n": 62,
-    "pct": 58.1,
-    "last": "2026-11-19"
    }
   ],
   "formats": [
@@ -6449,14 +6439,6 @@
     "n": 54,
     "pct": 40.7,
     "last": "2026-10-31"
-   },
-   {
-    "key": "Objective",
-    "label": "Objective",
-    "right": 67,
-    "n": 115,
-    "pct": 58.3,
-    "last": "2026-11-18"
    }
   ]
  },
@@ -7375,10 +7357,10 @@
  "revision_upcoming": 0,
  "pace": {
   "remaining": 88,
-  "needed_per_week": 51.3,
+  "needed_per_week": 56.0,
   "rate_per_week": 5.0,
   "recent_done_14d": 10,
-  "projected_finish": "2027-04-04",
+  "projected_finish": "2027-04-05",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7688,19 +7670,13 @@
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "10 topics understood in the last 14 days (5.0/week). 88 topics left; at this pace you finish around 2027-04-04, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 51.3 topics/week.",
+   "why": "10 topics understood in the last 14 days (5.0/week). 88 topics left; at this pace you finish around 2027-04-05, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 56.0 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
    "level": "high",
    "title": "Weak area: Paper II · Unit 1 Micro Economics",
    "why": "45.3% correct over 150 questions (weak below 60%).",
-   "action": "Revise this unit before adding new material."
-  },
-  {
-   "level": "high",
-   "title": "Weak area: Paper II · Unit 2 Macro Economics",
-   "why": "59.4% correct over 64 questions (weak below 60%).",
    "action": "Revise this unit before adding new material."
   },
   {
@@ -7831,14 +7807,8 @@
   },
   {
    "level": "medium",
-   "title": "Weak topic: 2.8 IS-LM Model Approach",
-   "why": "58.1% over 62 questions.",
-   "action": "Ask the teacher to re-teach it."
-  },
-  {
-   "level": "medium",
    "title": "Most mistakes are 'Concept gap'",
-   "why": "93 of 108 classified mistakes (86%).",
+   "why": "95 of 110 classified mistakes (86%).",
    "action": "Understanding gaps: go back to the lesson before more questions."
   },
   {
@@ -7849,12 +7819,22 @@
   },
   {
    "level": "medium",
-   "title": "You skipped 86% of NET popups this week",
-   "why": "12 of 14 NET popup questions were skipped.",
+   "title": "You skipped 92% of NET popups this week",
+   "why": "11 of 12 NET popup questions were skipped.",
    "action": "Each answered popup sharpens this tracker's picture of your weak spots."
   }
  ],
  "tests": [
+  {
+   "date": "2026-12-02",
+   "source": "Past paper",
+   "paper": "P2",
+   "topic": "2.8",
+   "topic_name": "IS-LM Model Approach",
+   "right": 24,
+   "n": 26,
+   "pct": 92.3
+  },
   {
    "date": "2026-11-19",
    "source": "Teacher test",
@@ -8144,16 +8124,6 @@
    "right": 1,
    "n": 1,
    "pct": 100.0
-  },
-  {
-   "date": "2026-10-12",
-   "source": "Teacher test",
-   "paper": "P2",
-   "topic": "1.1",
-   "topic_name": "Theory of Consumer Behaviour",
-   "right": 2,
-   "n": 9,
-   "pct": 22.2
   }
  ],
  "mocks": [],
@@ -8168,7 +8138,7 @@
   "paper1_quiet_days": 7
  },
  "inputs": {
-  "answers": 217,
+  "answers": 243,
   "popups_seen": 213,
   "study_rows": 16,
   "mocks": 0,
