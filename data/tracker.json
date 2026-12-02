@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-01T21:55",
- "today": "2026-12-01",
+ "generated": "2026-12-02T16:35",
+ "today": "2026-12-02",
  "exam": {
   "date": "2026-12-14",
   "label": "OFFICIAL WINDOW 14-21 Dec",
   "basis": "NTA UGC-NET Dec 2026 Information Bulletin (dated 2026-10-16): exam 14-18 Dec and 21 Dec 2026. Economics (code 01) subject-wise date not yet out; earliest day used. Saved: Govt Job/Government Teacher/notifications/2026-10-16_NTA-UGC-NET-Dec-2026-Information-Bulletin.pdf",
-  "days_left": 13
+  "days_left": 12
  },
  "status_labels": {
   "not_started": "Not started",
@@ -5629,13 +5629,6 @@
  "untagged": 3,
  "trend": [
   {
-   "date": "2026-11-02",
-   "n": 0,
-   "pct": null,
-   "roll_n": 50,
-   "roll_pct": 46.0
-  },
-  {
    "date": "2026-11-03",
    "n": 0,
    "pct": null,
@@ -5835,6 +5828,13 @@
    "date": "2026-12-01",
    "n": 1,
    "pct": 100.0,
+   "roll_n": 2,
+   "roll_pct": 100.0
+  },
+  {
+   "date": "2026-12-02",
+   "n": 0,
+   "pct": null,
    "roll_n": 2,
    "roll_pct": 100.0
   }
@@ -6353,6 +6353,12 @@
   {
    "date": "2026-12-01",
    "q": 1,
+   "sit": 0,
+   "min": 0
+  },
+  {
+   "date": "2026-12-02",
+   "q": 0,
    "sit": 0,
    "min": 0
   }
@@ -7369,10 +7375,10 @@
  "revision_upcoming": 0,
  "pace": {
   "remaining": 88,
-  "needed_per_week": 47.4,
+  "needed_per_week": 51.3,
   "rate_per_week": 5.0,
   "recent_done_14d": 10,
-  "projected_finish": "2027-04-03",
+  "projected_finish": "2027-04-04",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7459,7 +7465,7 @@
     "paper": "P2",
     "unit": 10,
     "name": "Indian Economy",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 11
@@ -7468,7 +7474,7 @@
     "paper": "P1",
     "unit": 1,
     "name": "Teaching Aptitude",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 6
@@ -7477,7 +7483,7 @@
     "paper": "P1",
     "unit": 2,
     "name": "Research Aptitude",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 6
@@ -7486,7 +7492,7 @@
     "paper": "P1",
     "unit": 7,
     "name": "Data Interpretation",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 5
@@ -7495,7 +7501,7 @@
     "paper": "P1",
     "unit": 5,
     "name": "Mathematical Reasoning and Aptitude",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 3
@@ -7504,7 +7510,7 @@
     "paper": "P1",
     "unit": 6,
     "name": "Logical Reasoning",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 6
@@ -7513,7 +7519,7 @@
     "paper": "P1",
     "unit": 4,
     "name": "Communication",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 4
@@ -7522,7 +7528,7 @@
     "paper": "P1",
     "unit": 8,
     "name": "Information and Communication Technology (ICT)",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 4
@@ -7531,7 +7537,7 @@
     "paper": "P1",
     "unit": 9,
     "name": "People, Development and Environment",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 7
@@ -7540,7 +7546,7 @@
     "paper": "P1",
     "unit": 10,
     "name": "Higher Education System",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 6
@@ -7549,7 +7555,7 @@
     "paper": "P1",
     "unit": 3,
     "name": "Comprehension",
-    "flag": "at risk",
+    "flag": "overdue",
     "target": "2026-12-01",
     "done": 0,
     "total": 1
@@ -7682,7 +7688,7 @@
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "10 topics understood in the last 14 days (5.0/week). 88 topics left; at this pace you finish around 2027-04-03, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 47.4 topics/week.",
+   "why": "10 topics understood in the last 14 days (5.0/week). 88 topics left; at this pace you finish around 2027-04-04, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 51.3 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
@@ -7753,6 +7759,72 @@
   },
   {
    "level": "medium",
+   "title": "Unit 10 Indian Economy is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/11 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Teaching Aptitude is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/6 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Research Aptitude is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/6 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Data Interpretation is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/5 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Mathematical Reasoning and Aptitude is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/3 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Logical Reasoning is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/6 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Communication is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/4 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Information and Communication Technology (ICT) is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/4 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I People, Development and Environment is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/7 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Higher Education System is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/6 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
+   "title": "Paper I Comprehension is past its plan date",
+   "why": "Planned to finish by 2026-12-01; 0/1 topics done.",
+   "action": "Re-plan or speed up this unit."
+  },
+  {
+   "level": "medium",
    "title": "Weak topic: 1.1 Theory of Consumer Behaviour",
    "why": "45.3% over 150 questions.",
    "action": "Ask the teacher to re-teach it."
@@ -7777,8 +7849,8 @@
   },
   {
    "level": "medium",
-   "title": "You skipped 85% of NET popups this week",
-   "why": "11 of 13 NET popup questions were skipped.",
+   "title": "You skipped 86% of NET popups this week",
+   "why": "12 of 14 NET popup questions were skipped.",
    "action": "Each answered popup sharpens this tracker's picture of your weak spots."
   }
  ],
@@ -8097,7 +8169,7 @@
  },
  "inputs": {
   "answers": 217,
-  "popups_seen": 212,
+  "popups_seen": 213,
   "study_rows": 16,
   "mocks": 0,
   "v2_synced": 1
