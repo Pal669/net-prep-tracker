@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T02:17",
+ "generated": "2026-12-06T13:28",
  "today": "2026-12-06",
  "exam": {
   "date": "2026-12-14",
@@ -1047,7 +1047,7 @@
          "name": "Fiscal and monetary policy in IS-LM: crowding out, Keynesian vs monetarist effectiveness, policy mix",
          "scope": "In scope",
          "sources": "JMI, CUK; A ch12, ch25A",
-         "status": "not_started"
+         "status": "understood"
         },
         {
          "id": "2.8e",
@@ -7334,9 +7334,9 @@
  "pace": {
   "remaining": 88,
   "needed_per_week": 77.0,
-  "rate_per_week": 5.0,
-  "recent_done_14d": 10,
-  "projected_finish": "2027-04-08",
+  "rate_per_week": 5.5,
+  "recent_done_14d": 11,
+  "projected_finish": "2027-03-28",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7646,7 +7646,7 @@
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "10 topics understood in the last 14 days (5.0/week). 88 topics left; at this pace you finish around 2027-04-08, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 77.0 topics/week.",
+   "why": "11 topics understood in the last 14 days (5.5/week). 88 topics left; at this pace you finish around 2027-03-28, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 77.0 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
