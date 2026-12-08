@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08T07:56",
- "today": "2026-12-08",
+ "generated": "2026-12-09T05:11",
+ "today": "2026-12-09",
  "exam": {
   "date": "2026-12-14",
   "label": "OFFICIAL WINDOW 14-21 Dec",
   "basis": "NTA UGC-NET Dec 2026 Information Bulletin (dated 2026-10-16): exam 14-18 Dec and 21 Dec 2026. Economics (code 01) subject-wise date not yet out; earliest day used. Saved: Govt Job/Government Teacher/notifications/2026-10-16_NTA-UGC-NET-Dec-2026-Information-Bulletin.pdf",
-  "days_left": 6
+  "days_left": 5
  },
  "status_labels": {
   "not_started": "Not started",
@@ -5629,13 +5629,6 @@
  "untagged": 3,
  "trend": [
   {
-   "date": "2026-11-09",
-   "n": 0,
-   "pct": null,
-   "roll_n": 13,
-   "roll_pct": 53.8
-  },
-  {
    "date": "2026-11-10",
    "n": 7,
    "pct": 71.4,
@@ -5837,6 +5830,13 @@
    "pct": null,
    "roll_n": 28,
    "roll_pct": 85.7
+  },
+  {
+   "date": "2026-12-09",
+   "n": 0,
+   "pct": null,
+   "roll_n": 2,
+   "roll_pct": 0.0
   }
  ],
  "calendar": [
@@ -6352,6 +6352,12 @@
   },
   {
    "date": "2026-12-08",
+   "q": 0,
+   "sit": 0,
+   "min": 0
+  },
+  {
+   "date": "2026-12-09",
    "q": 0,
    "sit": 0,
    "min": 0
@@ -7345,10 +7351,10 @@
  "revision_upcoming": 0,
  "pace": {
   "remaining": 88,
-  "needed_per_week": 102.7,
+  "needed_per_week": 123.2,
   "rate_per_week": 2.0,
   "recent_done_14d": 4,
-  "projected_finish": "2027-10-12",
+  "projected_finish": "2027-10-13",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7664,7 +7670,7 @@
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "4 topics understood in the last 14 days (2.0/week). 88 topics left; at this pace you finish around 2027-10-12, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 102.7 topics/week.",
+   "why": "4 topics understood in the last 14 days (2.0/week). 88 topics left; at this pace you finish around 2027-10-13, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 123.2 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
