@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T08:57",
+ "generated": "2026-12-10T20:12",
  "today": "2026-12-10",
  "exam": {
   "date": "2026-12-14",
@@ -8145,7 +8145,7 @@
  },
  "inputs": {
   "answers": 254,
-  "popups_seen": 221,
+  "popups_seen": 223,
   "study_rows": 16,
   "mocks": 0,
   "v2_synced": 1
