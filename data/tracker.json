@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-11T21:03",
- "today": "2026-12-11",
+ "generated": "2026-12-12T11:30",
+ "today": "2026-12-12",
  "exam": {
   "date": "2026-12-14",
   "label": "OFFICIAL WINDOW 14-21 Dec",
   "basis": "NTA UGC-NET Dec 2026 Information Bulletin (dated 2026-10-16): exam 14-18 Dec and 21 Dec 2026. Economics (code 01) subject-wise date not yet out; earliest day used. Saved: Govt Job/Government Teacher/notifications/2026-10-16_NTA-UGC-NET-Dec-2026-Information-Bulletin.pdf",
-  "days_left": 3
+  "days_left": 2
  },
  "status_labels": {
   "not_started": "Not started",
@@ -5629,13 +5629,6 @@
  "untagged": 3,
  "trend": [
   {
-   "date": "2026-11-12",
-   "n": 0,
-   "pct": null,
-   "roll_n": 18,
-   "roll_pct": 55.6
-  },
-  {
    "date": "2026-11-13",
    "n": 0,
    "pct": null,
@@ -5837,6 +5830,13 @@
    "pct": null,
    "roll_n": 11,
    "roll_pct": 36.4
+  },
+  {
+   "date": "2026-12-12",
+   "n": 0,
+   "pct": null,
+   "roll_n": 5,
+   "roll_pct": 20.0
   }
  ],
  "calendar": [
@@ -6370,6 +6370,12 @@
   },
   {
    "date": "2026-12-11",
+   "q": 0,
+   "sit": 0,
+   "min": 0
+  },
+  {
+   "date": "2026-12-12",
    "q": 0,
    "sit": 0,
    "min": 0
@@ -7363,10 +7369,10 @@
  "revision_upcoming": 0,
  "pace": {
   "remaining": 88,
-  "needed_per_week": 205.3,
-  "rate_per_week": 1.0,
-  "recent_done_14d": 2,
-  "projected_finish": "2028-08-18",
+  "needed_per_week": 308.0,
+  "rate_per_week": 0.5,
+  "recent_done_14d": 1,
+  "projected_finish": "2030-04-27",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7682,7 +7688,7 @@
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "2 topics understood in the last 14 days (1.0/week). 88 topics left; at this pace you finish around 2028-08-18, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 205.3 topics/week.",
+   "why": "1 topics understood in the last 14 days (0.5/week). 88 topics left; at this pace you finish around 2030-04-27, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 308.0 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
@@ -7690,12 +7696,6 @@
    "title": "Weak area: Paper II · Unit 1 Micro Economics",
    "why": "45.3% correct over 150 questions (weak below 60%).",
    "action": "Revise this unit before adding new material."
-  },
-  {
-   "level": "high",
-   "title": "Accuracy is falling",
-   "why": "36.4% this week vs 92.6% the week before.",
-   "action": "Check the weak list below."
   },
   {
    "level": "medium",
