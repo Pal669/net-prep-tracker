@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T09:25",
- "today": "2026-12-14",
+ "generated": "2026-12-15T15:44",
+ "today": "2026-12-15",
  "exam": {
   "date": "2026-12-14",
   "label": "OFFICIAL WINDOW 14-21 Dec",
   "basis": "NTA UGC-NET Dec 2026 Information Bulletin (dated 2026-10-16): exam 14-18 Dec and 21 Dec 2026. Economics (code 01) subject-wise date not yet out; earliest day used. Saved: Govt Job/Government Teacher/notifications/2026-10-16_NTA-UGC-NET-Dec-2026-Information-Bulletin.pdf",
-  "days_left": 0
+  "days_left": -1
  },
  "status_labels": {
   "not_started": "Not started",
@@ -5629,13 +5629,6 @@
  "untagged": 3,
  "trend": [
   {
-   "date": "2026-11-15",
-   "n": 4,
-   "pct": 50.0,
-   "roll_n": 28,
-   "roll_pct": 64.3
-  },
-  {
    "date": "2026-11-16",
    "n": 9,
    "pct": 44.4,
@@ -5833,6 +5826,13 @@
   },
   {
    "date": "2026-12-14",
+   "n": 0,
+   "pct": null,
+   "roll_n": 0,
+   "roll_pct": null
+  },
+  {
+   "date": "2026-12-15",
    "n": 0,
    "pct": null,
    "roll_n": 0,
@@ -6349,11 +6349,17 @@
    "q": 0,
    "sit": 0,
    "min": 0
+  },
+  {
+   "date": "2026-12-15",
+   "q": 0,
+   "sit": 0,
+   "min": 0
   }
  ],
  "streak": 0,
  "last_active": "2026-12-06",
- "active_days_30": 11,
+ "active_days_30": 10,
  "strengths": {
   "units": [],
   "topics": [],
@@ -7342,7 +7348,7 @@
   "needed_per_week": 616.0,
   "rate_per_week": 0.5,
   "recent_done_14d": 1,
-  "projected_finish": "2030-04-29",
+  "projected_finish": "2030-04-30",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7658,7 +7664,7 @@
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "1 topics understood in the last 14 days (0.5/week). 88 topics left; at this pace you finish around 2030-04-29, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 616.0 topics/week.",
+   "why": "1 topics understood in the last 14 days (0.5/week). 88 topics left; at this pace you finish around 2030-04-30, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 616.0 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
