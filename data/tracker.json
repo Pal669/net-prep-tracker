@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T23:17",
- "today": "2026-12-18",
+ "generated": "2026-12-19T11:04",
+ "today": "2026-12-19",
  "exam": {
   "date": "2026-12-14",
   "label": "OFFICIAL WINDOW 14-21 Dec",
   "basis": "NTA UGC-NET Dec 2026 Information Bulletin (dated 2026-10-16): exam 14-18 Dec and 21 Dec 2026. Economics (code 01) subject-wise date not yet out; earliest day used. Saved: Govt Job/Government Teacher/notifications/2026-10-16_NTA-UGC-NET-Dec-2026-Information-Bulletin.pdf",
-  "days_left": -4
+  "days_left": -5
  },
  "status_labels": {
   "not_started": "Not started",
@@ -5634,13 +5634,6 @@
  "untagged": 5,
  "trend": [
   {
-   "date": "2026-11-19",
-   "n": 2,
-   "pct": 100.0,
-   "roll_n": 50,
-   "roll_pct": 56.0
-  },
-  {
    "date": "2026-11-20",
    "n": 0,
    "pct": null,
@@ -5840,6 +5833,13 @@
    "date": "2026-12-18",
    "n": 5,
    "pct": 80.0,
+   "roll_n": 12,
+   "roll_pct": 75.0
+  },
+  {
+   "date": "2026-12-19",
+   "n": 0,
+   "pct": null,
    "roll_n": 12,
    "roll_pct": 75.0
   }
@@ -6378,11 +6378,17 @@
    "q": 5,
    "sit": 0,
    "min": 0
+  },
+  {
+   "date": "2026-12-19",
+   "q": 0,
+   "sit": 0,
+   "min": 0
   }
  ],
  "streak": 1,
  "last_active": "2026-12-18",
- "active_days_30": 9,
+ "active_days_30": 8,
  "strengths": {
   "units": [],
   "topics": [
@@ -7382,15 +7388,25 @@
    "cause": "Cause vs result",
    "next": "2026-12-18",
    "status": "Open"
+  },
+  {
+   "unit": 2,
+   "folder": "02-Macro",
+   "date": "2026-12-18",
+   "topic": "B7 Topic 3.1 Keynes AS",
+   "question": "NET 15J3-9: Keynes AS in depression",
+   "cause": "Concept gap",
+   "next": "2026-12-19",
+   "status": "Open"
   }
  ],
- "revision_upcoming": 1,
+ "revision_upcoming": 0,
  "pace": {
   "remaining": 88,
   "needed_per_week": 616.0,
   "rate_per_week": 3.0,
   "recent_done_14d": 6,
-  "projected_finish": "2027-07-11",
+  "projected_finish": "2027-07-12",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7693,14 +7709,14 @@
  "nudges": [
   {
    "level": "high",
-   "title": "92 revision questions due",
+   "title": "93 revision questions due",
    "why": "Mistakes come back after 1, 3 and 7 days; these have reached their review date.",
    "action": "Say \"revise my mistakes\" to the economics teacher."
   },
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "6 topics understood in the last 14 days (3.0/week). 88 topics left; at this pace you finish around 2027-07-11, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 616.0 topics/week.",
+   "why": "6 topics understood in the last 14 days (3.0/week). 88 topics left; at this pace you finish around 2027-07-12, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 616.0 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
@@ -7846,12 +7862,6 @@
    "title": "Paper I has been quiet",
    "why": "No Paper I questions or study in the last 7 days. Paper I is 100 of the 300 marks.",
    "action": "The plan has 30 minutes a day for Paper I."
-  },
-  {
-   "level": "good",
-   "title": "Accuracy is rising",
-   "why": "75.0% this week vs 36.4% the week before.",
-   "action": ""
   }
  ],
  "tests": [
