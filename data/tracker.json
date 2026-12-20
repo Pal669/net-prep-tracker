@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:58",
+ "generated": "2026-12-20T22:57",
  "today": "2026-12-20",
  "exam": {
   "date": "2026-12-14",
@@ -7832,6 +7832,12 @@
    "title": "Paper I has been quiet",
    "why": "No Paper I questions or study in the last 7 days. Paper I is 100 of the 300 marks.",
    "action": "The plan has 30 minutes a day for Paper I."
+  },
+  {
+   "level": "medium",
+   "title": "You skipped 89% of NET popups this week",
+   "why": "17 of 19 NET popup questions were skipped.",
+   "action": "Each answered popup sharpens this tracker's picture of your weak spots."
   }
  ],
  "tests": [
@@ -8149,7 +8155,7 @@
  },
  "inputs": {
   "answers": 266,
-  "popups_seen": 232,
+  "popups_seen": 243,
   "study_rows": 16,
   "mocks": 0,
   "v2_synced": 2
