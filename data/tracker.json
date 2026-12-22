@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-22T11:37",
- "today": "2026-12-22",
+ "generated": "2026-12-23T01:02",
+ "today": "2026-12-23",
  "exam": {
   "date": "2026-12-14",
   "label": "OFFICIAL WINDOW 14-21 Dec",
   "basis": "NTA UGC-NET Dec 2026 Information Bulletin (dated 2026-10-16): exam 14-18 Dec and 21 Dec 2026. Economics (code 01) subject-wise date not yet out; earliest day used. Saved: Govt Job/Government Teacher/notifications/2026-10-16_NTA-UGC-NET-Dec-2026-Information-Bulletin.pdf",
-  "days_left": -8
+  "days_left": -9
  },
  "status_labels": {
   "not_started": "Not started",
@@ -5634,13 +5634,6 @@
  "untagged": 10,
  "trend": [
   {
-   "date": "2026-11-23",
-   "n": 0,
-   "pct": null,
-   "roll_n": 25,
-   "roll_pct": 56.0
-  },
-  {
    "date": "2026-11-24",
    "n": 2,
    "pct": 100.0,
@@ -5842,6 +5835,13 @@
    "pct": null,
    "roll_n": 14,
    "roll_pct": 71.4
+  },
+  {
+   "date": "2026-12-23",
+   "n": 0,
+   "pct": null,
+   "roll_n": 5,
+   "roll_pct": 80.0
   }
  ],
  "calendar": [
@@ -6357,6 +6357,12 @@
   },
   {
    "date": "2026-12-22",
+   "q": 0,
+   "sit": 0,
+   "min": 0
+  },
+  {
+   "date": "2026-12-23",
    "q": 0,
    "sit": 0,
    "min": 0
@@ -7382,7 +7388,7 @@
   "needed_per_week": 616.0,
   "rate_per_week": 2.5,
   "recent_done_14d": 5,
-  "projected_finish": "2027-08-25",
+  "projected_finish": "2027-08-26",
   "unit_flags": [
    {
     "paper": "P2",
@@ -7698,7 +7704,7 @@
   {
    "level": "high",
    "title": "Paper II pace is behind the exam date",
-   "why": "5 topics understood in the last 14 days (2.5/week). 88 topics left; at this pace you finish around 2027-08-25, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 616.0 topics/week.",
+   "why": "5 topics understood in the last 14 days (2.5/week). 88 topics left; at this pace you finish around 2027-08-26, after the exam (2026-12-14, OFFICIAL WINDOW 14-21 Dec). Needed: 616.0 topics/week.",
    "action": "Decide: more hours, faster passes on familiar topics, or a later exam cycle."
   },
   {
@@ -7847,8 +7853,8 @@
   },
   {
    "level": "medium",
-   "title": "You skipped 87% of NET popups this week",
-   "why": "26 of 30 NET popup questions were skipped.",
+   "title": "You skipped 100% of NET popups this week",
+   "why": "27 of 27 NET popup questions were skipped.",
    "action": "Each answered popup sharpens this tracker's picture of your weak spots."
   }
  ],
@@ -8167,7 +8173,7 @@
  },
  "inputs": {
   "answers": 272,
-  "popups_seen": 398,
+  "popups_seen": 403,
   "study_rows": 16,
   "mocks": 0,
   "v2_synced": 2
