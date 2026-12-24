@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T12:02",
+ "generated": "2026-12-24T13:30",
  "today": "2026-12-24",
  "exam": {
   "date": "2026-12-14",
@@ -7860,7 +7860,7 @@
   {
    "level": "medium",
    "title": "You skipped 100% of NET popups this week",
-   "why": "27 of 27 NET popup questions were skipped.",
+   "why": "32 of 32 NET popup questions were skipped.",
    "action": "Each answered popup sharpens this tracker's picture of your weak spots."
   }
  ],
@@ -8179,7 +8179,7 @@
  },
  "inputs": {
   "answers": 272,
-  "popups_seen": 403,
+  "popups_seen": 408,
   "study_rows": 16,
   "mocks": 0,
   "v2_synced": 2
